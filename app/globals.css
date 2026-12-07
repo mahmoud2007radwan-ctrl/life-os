@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#080b14;color:#f8fafc;font-family:Arial,Helvetica,sans-serif}
+button,input,textarea,select{font:inherit}
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-thumb{background:#ffffff18}
+.grid-bg{background-image:linear-gradient(#ffffff05 1px,transparent 1px),linear-gradient(90deg,#ffffff05 1px,transparent 1px);background-size:40px 40px}
+.glass{background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.08);backdrop-filter:blur(16px)}
+.input{width:100%;background:#ffffff08;border:1px solid #ffffff16;padding:.7rem .8rem;color:white;outline:none}
+.input:focus{border-color:#3b82f6}
+.btn{border:1px solid #ffffff14;background:#ffffff08;padding:.65rem .9rem;color:white;cursor:pointer}
+.btn:hover{background:#ffffff12}
+.btn-primary{background:#2563eb;border-color:#3b82f6}
+.btn-danger{color:#f87171}
+.card{background:#ffffff03;border:1px solid #ffffff0d;padding:1.25rem}

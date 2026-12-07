@@ -1,0 +1,2 @@
+import {createClient} from "@/lib/supabase/server"; import {AnalyticsClient} from "@/components/analytics-client";
+export default async function Page(){const s=await createClient();const {data:{user}}=await s.auth.getUser();if(!user)return null;const [{data:h},{data:c},{data:j}]=await Promise.all([s.from("habits").select("*").eq("user_id",user.id),s.from("habit_completions").select("*").eq("user_id",user.id),s.from("journal_entries").select("*").eq("user_id",user.id).order("entry_date")]);return <AnalyticsClient habits={h||[]} completions={c||[]} journal={j||[]}/> }
